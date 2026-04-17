@@ -1,0 +1,434 @@
+:root {
+  color-scheme: light;
+  --bg: #f5f7fa;
+  --surface: #ffffff;
+  --surface-soft: #f8fafc;
+  --border: #e4e7ec;
+  --text: #101828;
+  --muted: #667085;
+  --accent: #22c55e;
+  --accent-soft: #ecfdf3;
+  --warning-soft: #fff7ed;
+  --warning-text: #c2410c;
+  --success-soft: #ecfdf3;
+  --success-text: #15803d;
+  --shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app-shell {
+  max-width: 1460px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.topbar,
+.panel,
+.summary-card,
+.notice,
+.vehicle-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+}
+
+.topbar {
+  padding: 18px 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.brand-logo {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  flex: 0 0 64px;
+  display: block;
+}
+
+.eyebrow {
+  margin: 0 0 2px;
+  color: #16a34a;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.hero-copy,
+.panel-heading span,
+.summary-card span,
+.summary-card small,
+.summary,
+.empty-text,
+.vehicle-topline p,
+.topbar-meta span,
+.issue-chip span,
+.mini-item {
+  color: var(--muted);
+}
+
+.hero-copy {
+  margin-top: 8px;
+  max-width: 700px;
+  line-height: 1.45;
+  font-size: 14px;
+}
+
+.topbar-meta {
+  min-width: 220px;
+  text-align: right;
+}
+
+.topbar-meta strong {
+  display: block;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+.secondary-button {
+  min-height: 36px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.secondary-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.summary-grid {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.summary-card {
+  padding: 14px 16px;
+}
+
+.summary-card strong {
+  display: block;
+  margin: 8px 0 4px;
+  font-size: 24px;
+  line-height: 1.1;
+}
+
+.accent-card {
+  background: linear-gradient(180deg, #f6fff8 0%, #ffffff 100%);
+}
+
+.notice {
+  margin-top: 14px;
+  padding: 12px 14px;
+  font-size: 14px;
+}
+
+.notice.success {
+  background: var(--success-soft);
+  color: var(--success-text);
+}
+
+.notice.error {
+  background: #fef3f2;
+  color: #b42318;
+}
+
+.page-grid {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: 390px minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+
+.left-column,
+.right-column,
+.mini-list,
+.stack-form,
+.vehicle-list,
+.issue-tags,
+.compact-charts {
+  display: grid;
+  gap: 12px;
+}
+
+.panel {
+  padding: 14px;
+}
+
+.panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.panel-heading.compact {
+  margin-bottom: 10px;
+}
+
+.stack-form input,
+.stack-form select,
+.stack-form textarea,
+.stack-form button {
+  width: 100%;
+  min-height: 38px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-soft);
+  padding: 9px 11px;
+  color: var(--text);
+}
+
+.stack-form textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.dense-form input,
+.dense-form select,
+.dense-form button {
+  min-height: 36px;
+}
+
+.stack-form button {
+  background: #111827;
+  color: #ffffff;
+  border-color: #111827;
+  font-weight: 600;
+}
+
+.stack-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.two-col,
+.three-col {
+  display: grid;
+  gap: 10px;
+}
+
+.two-col {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.three-col {
+  grid-template-columns: 1.5fr 0.7fr 0.8fr;
+}
+
+.intro-panel {
+  background: #f8fafc;
+}
+
+.mini-item {
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: #ffffff;
+  font-size: 13px;
+}
+
+.tracker-panel {
+  min-height: 0;
+}
+
+.compact-list {
+  max-height: 530px;
+  overflow: auto;
+  padding-right: 4px;
+}
+
+.vehicle-card.compact-card {
+  padding: 12px;
+}
+
+.compact-row,
+.card-meta {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.vehicle-topline p {
+  margin-top: 4px;
+  font-size: 12px;
+}
+
+.card-meta {
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.compact-summary {
+  margin: 10px 0;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.compact-tags {
+  gap: 8px;
+}
+
+.compact-chip {
+  padding: 9px 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface-soft);
+}
+
+.compact-chip strong,
+.compact-chip span {
+  display: block;
+}
+
+.compact-chip span {
+  margin-top: 4px;
+  font-size: 12px;
+}
+
+.status-pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-pill.open {
+  background: var(--warning-soft);
+  color: var(--warning-text);
+}
+
+.status-pill.paid {
+  background: var(--success-soft);
+  color: var(--success-text);
+}
+
+.charts-panel {
+  min-height: 0;
+}
+
+.compact-charts {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.chart-panel {
+  min-height: 260px;
+}
+
+.chart-wrap {
+  width: 100%;
+  height: 180px;
+}
+
+@media (max-width: 1200px) {
+  .summary-grid,
+  .compact-charts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .page-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .compact-list {
+    max-height: none;
+    overflow: visible;
+  }
+}
+
+@media (max-width: 760px) {
+  .app-shell {
+    padding: 12px;
+  }
+
+  .topbar,
+  .panel,
+  .summary-card {
+    padding: 14px;
+  }
+
+  .topbar,
+  .panel-heading,
+  .compact-row,
+  .card-meta,
+  .topbar-meta {
+    display: grid;
+    text-align: left;
+  }
+
+  .summary-grid,
+  .compact-charts,
+  .two-col,
+  .three-col {
+    grid-template-columns: 1fr;
+  }
+}
